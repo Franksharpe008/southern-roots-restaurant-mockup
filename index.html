@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Southern Roots Restaurant - Premium services in Pine Bluff, AR">
+    <title>Southern Roots Restaurant | Pine Bluff, AR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark: #0a0a0a;
+            --darker: #050505;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--darker);
+            color: white;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-gold {
+            color: var(--gold);
+        }
+        .bg-gold {
+            background-color: var(--gold);
+        }
+        .border-gold {
+            border-color: var(--gold);
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(10,10,10,0.9) 0%, rgba(10,10,10,0.7) 100%),
+                        url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1920&h=1080&fit=crop') center/cover;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="font-serif text-2xl font-bold">Southern Roots Restaurant</h1>
+            <div class="hidden md:flex space-x-8">
+                <a href="#services" class="hover:text-gold transition">Services</a>
+                <a href="#about" class="hover:text-gold transition">About</a>
+                <a href="#contact" class="hover:text-gold transition">Contact</a>
+            </div>
+            <a href="tel:870-555-3456" class="bg-gold text-black px-6 py-2 font-semibold hover:bg-gold/80 transition">
+                Call Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="text-center px-6">
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6">
+                Southern Roots Restaurant
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8">
+                Premium Services in Pine Bluff, AR
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="tel:870-555-3456" class="bg-gold text-black px-8 py-4 font-semibold hover:bg-gold/80 transition">
+                    Call Now
+                </a>
+                <a href="#services" class="border-2 border-gold text-gold px-8 py-4 font-semibold hover:bg-gold hover:text-black transition">
+                    View Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-center mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 p-8 border border-gold/20 hover:border-gold transition">
+                    <div class="text-gold mb-4">
+                        <i data-lucide="star" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Premium Service</h3>
+                    <p class="text-gray-400">Expert service with attention to detail</p>
+                </div>
+                <div class="bg-zinc-900 p-8 border border-gold/20 hover:border-gold transition">
+                    <div class="text-gold mb-4">
+                        <i data-lucide="award" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Quality Guaranteed</h3>
+                    <p class="text-gray-400">Satisfaction guaranteed on every visit</p>
+                </div>
+                <div class="bg-zinc-900 p-8 border border-gold/20 hover:border-gold transition">
+                    <div class="text-gold mb-4">
+                        <i data-lucide="clock" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Flexible Hours</h3>
+                    <p class="text-gray-400">Convenient scheduling available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">About Us</h2>
+                    <p class="text-gray-300 text-lg mb-6">
+                        Serving Pine Bluff with excellence. We're dedicated to providing premium services 
+                        that exceed your expectations.
+                    </p>
+                    <p class="text-gray-300 text-lg">
+                        Located at 303 Central Avenue, Pine Bluff, AR 71601, we're proud to be part of this community.
+                    </p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&h=400&fit=crop" 
+                         alt="About Southern Roots Restaurant" 
+                         class="w-full h-80 object-cover border-2 border-gold/30">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-center mb-12">Contact Us</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-serif text-2xl font-bold mb-6">Get In Touch</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center gap-4">
+                            <i data-lucide="phone" class="text-gold"></i>
+                            <a href="tel:870-555-3456" class="hover:text-gold transition">
+                                870-555-3456
+                            </a>
+                        </p>
+                        <p class="flex items-center gap-4">
+                            <i data-lucide="map-pin" class="text-gold"></i>
+                            <span>303 Central Avenue, Pine Bluff, AR 71601</span>
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-serif text-2xl font-bold mb-6">Hours</h3>
+                    <div class="space-y-2 text-gray-300">
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-950 py-8 border-t border-gold/20">
+        <div class="max-w-7xl mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2025 Southern Roots Restaurant. All rights reserved.</p>
+            <p class="mt-2 text-sm">Proudly serving Pine Bluff, AR</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
